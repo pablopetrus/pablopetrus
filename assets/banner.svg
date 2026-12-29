@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" role="img" aria-labelledby="title">
-<title id="title">Pablo Contreras · AI with business sense · Granada, Spain</title>
+<title id="title">Pablo Contreras · AI with business sense</title>
 <style>
 @media (prefers-color-scheme:light) {
 #paper {fill:#f6f8fa}
 #titleblock {fill:#171e28}
-#city {fill:#526579}
 #hills {stroke:#a94320}
 }
 </style>
@@ -15,11 +14,9 @@
  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffbf79"/><stop offset="1" stop-color="#ff8354"/></linearGradient>
  <clipPath id="sky"><polygon points="492,0 492,200 492,195.2 497,195.7 501,193.0 506,191.6 510,189.8 515,192.1 520,193.7 524,195.8 529,198.2 533,191.8 538,189.2 543,189.8 547,184.3 552,185.0 556,183.5 561,173.9 566,170.1 570,166.3 575,163.2 579,164.3 584,162.8 589,161.8 593,159.0 598,157.9 602,162.0 607,160.6 612,161.0 616,161.1 621,150.9 625,146.3 630,144.3 635,137.2 639,135.9 644,131.6 648,123.2 653,118.8 658,116.7 662,122.1 667,127.5 671,131.3 676,136.1 681,133.7 685,134.6 690,140.5 694,138.2 699,139.0 704,138.4 708,129.2 713,126.2 717,125.0 722,121.7 727,121.1 731,116.7 736,111.3 740,105.1 745,100.0 750,100.1 754,94.0 759,87.2 763,82.2 768,68.9 773,62.0 777,60.8 782,55.1 786,58.5 791,61.7 796,61.3 800,66.8 805,74.0 809,82.8 814,90.1 819,93.6 823,99.0 828,99.5 832,102.3 837,110.4 842,109.2 846,108.5 851,109.1 855,101.8 860,101.5 865,104.7 869,103.8 874,106.0 878,109.0 883,113.5 888,120.5 892,128.4 897,140.2 901,145.5 906,147.6 911,153.2 915,151.7 920,154.0 924,161.4 929,159.4 934,159.0 938,159.2 943,155.0 947,157.1 952,160.7 957,163.8 961,167.4 966,168.6 970,173.3 975,176.1 980,179.7 984,188.5 989,187.8 993,185.8 998,188.4 1000,0"/></clipPath>
 </defs>
-<g id="titleblock" transform="translate(12 0)" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif">
+<g id="titleblock" transform="translate(12 23)" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif">
  <text x="20" y="92" font-weight="700" font-size="61" letter-spacing="-2.7">Pablo Contreras</text>
  <text x="23" y="138" font-size="29" letter-spacing="-.6">AI with business sense<tspan fill="#ff9368" font-weight="700">.</tspan></text>
- <path d="M24 180h35" stroke="#ff9368" stroke-width="3.5" stroke-linecap="round"/>
- <text id="city" x="73" y="186" font-size="17" font-weight="bold" letter-spacing="2.1" font-family="Consolas, 'Courier New', monospace" fill="#9cabbc">GRANADA, SPAIN</text>
 </g>
 <g clip-path="url(#sky)">
  <circle cx="702" cy="99" r="56" fill="url(#sun)"/>
