@@ -1,9 +1,9 @@
 [![Pablo Contreras · AI with business sense · Granada, Spain](./assets/pablo.svg)](https://pablopetrus.com/)
 
-[![Portfolio · pablopetrus.com](./assets/web.svg)](https://pablopetrus.com/)
-[![LinkedIn · Pablo Contreras](./assets/linkedin.svg)](https://www.linkedin.com/in/pablocontrerasperez/)
-[![GenAI Arena · Winner](./assets/genai.svg)](https://credsverse.com/credentials/e8047661-3405-496e-9096-0d2059028b38)
-[![NASA Space Apps · Best AI Solution](./assets/space.svg)](https://pablopetrus.com/#projects)
+[![Portfolio · pablopetrus.com](./assets/badges/web.svg)](https://pablopetrus.com/)
+[![LinkedIn · Pablo Contreras](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/pablocontrerasperez/)
+[![GenAI Arena · Winner](./assets/badges/genai.svg)](https://credsverse.com/credentials/e8047661-3405-496e-9096-0d2059028b38)
+[![NASA Space Apps · Best AI Solution](./assets/badges/space.svg)](https://pablopetrus.com/#projects)
 
 At 16, I helped my first client automate content production. Now I study **Computer Science and Business Administration** at the University of Granada. I build tools for creators and experiment with how AI agents work together.
 
