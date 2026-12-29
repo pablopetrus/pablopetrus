@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="28" viewBox="0 0 162 28" role="img" aria-label="Portfolio · pablopetrus.com">
+<clipPath id="r"><rect width="162" height="28" rx="5"/></clipPath>
+<g clip-path="url(#r)"><path fill="#343d49" d="M0 0h162v28H0z"/><path fill="#a84320" d="M58 0h104v28H58z"/></g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#fff">
+<text x="29.0" y="18">Portfolio</text><text x="110.0" y="18" font-weight="500">pablopetrus.com</text>
+</g></svg>
